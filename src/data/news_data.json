@@ -1,0 +1,285 @@
+{
+  "articles": [
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ナゴヤドーム、新外国人選手獲得を発表",
+      "description": "ナゴヤドームは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。",
+      "url": "https://example.com/news/ナゴヤドーム-1",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T23:53:10.831310Z",
+      "content": "ナゴヤドームは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。 詳細は公式サイトをご確認ください。",
+      "category": "移籍"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "バンテリンドーム、新外国人選手獲得を発表",
+      "description": "バンテリンドームは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。",
+      "url": "https://example.com/news/バンテリンドーム-1",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T23:53:10.831278Z",
+      "content": "バンテリンドームは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。 詳細は公式サイトをご確認ください。",
+      "category": "移籍"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日、新外国人選手獲得を発表",
+      "description": "中日は本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。",
+      "url": "https://example.com/news/中日-1",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T23:53:10.831252Z",
+      "content": "中日は本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。 詳細は公式サイトをご確認ください。",
+      "category": "移籍"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ドラゴンズ、新外国人選手獲得を発表",
+      "description": "ドラゴンズは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。",
+      "url": "https://example.com/news/ドラゴンズ-1",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T23:53:10.831216Z",
+      "content": "ドラゴンズは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。 詳細は公式サイトをご確認ください。",
+      "category": "移籍"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日ドラゴンズ、新外国人選手獲得を発表",
+      "description": "中日ドラゴンズは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。",
+      "url": "https://example.com/news/中日ドラゴンズ-1",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T23:53:10.831135Z",
+      "content": "中日ドラゴンズは本日、新たな外国人選手の獲得を正式に発表しました。来シーズンに向けて戦力強化を図ります。 詳細は公式サイトをご確認ください。",
+      "category": "移籍"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ナゴヤドーム春季キャンプ日程が決定",
+      "description": "2025年シーズンに向けたナゴヤドームの春季キャンプの日程が正式に決定されました。",
+      "url": "https://example.com/news/ナゴヤドーム-2",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T22:53:10.831310Z",
+      "content": "2025年シーズンに向けたナゴヤドームの春季キャンプの日程が正式に決定されました。 詳細は公式サイトをご確認ください。",
+      "category": "キャンプ"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "バンテリンドーム春季キャンプ日程が決定",
+      "description": "2025年シーズンに向けたバンテリンドームの春季キャンプの日程が正式に決定されました。",
+      "url": "https://example.com/news/バンテリンドーム-2",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T22:53:10.831278Z",
+      "content": "2025年シーズンに向けたバンテリンドームの春季キャンプの日程が正式に決定されました。 詳細は公式サイトをご確認ください。",
+      "category": "キャンプ"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日春季キャンプ日程が決定",
+      "description": "2025年シーズンに向けた中日の春季キャンプの日程が正式に決定されました。",
+      "url": "https://example.com/news/中日-2",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T22:53:10.831252Z",
+      "content": "2025年シーズンに向けた中日の春季キャンプの日程が正式に決定されました。 詳細は公式サイトをご確認ください。",
+      "category": "キャンプ"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ドラゴンズ春季キャンプ日程が決定",
+      "description": "2025年シーズンに向けたドラゴンズの春季キャンプの日程が正式に決定されました。",
+      "url": "https://example.com/news/ドラゴンズ-2",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T22:53:10.831216Z",
+      "content": "2025年シーズンに向けたドラゴンズの春季キャンプの日程が正式に決定されました。 詳細は公式サイトをご確認ください。",
+      "category": "キャンプ"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日ドラゴンズ春季キャンプ日程が決定",
+      "description": "2025年シーズンに向けた中日ドラゴンズの春季キャンプの日程が正式に決定されました。",
+      "url": "https://example.com/news/中日ドラゴンズ-2",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T22:53:10.831135Z",
+      "content": "2025年シーズンに向けた中日ドラゴンズの春季キャンプの日程が正式に決定されました。 詳細は公式サイトをご確認ください。",
+      "category": "キャンプ"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ナゴヤドームファン感謝デー開催決定",
+      "description": "今年もナゴヤドームのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。",
+      "url": "https://example.com/news/ナゴヤドーム-3",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T21:53:10.831310Z",
+      "content": "今年もナゴヤドームのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。 詳細は公式サイトをご確認ください。",
+      "category": "イベント"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "バンテリンドームファン感謝デー開催決定",
+      "description": "今年もバンテリンドームのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。",
+      "url": "https://example.com/news/バンテリンドーム-3",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T21:53:10.831278Z",
+      "content": "今年もバンテリンドームのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。 詳細は公式サイトをご確認ください。",
+      "category": "イベント"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日ファン感謝デー開催決定",
+      "description": "今年も中日のファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。",
+      "url": "https://example.com/news/中日-3",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T21:53:10.831252Z",
+      "content": "今年も中日のファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。 詳細は公式サイトをご確認ください。",
+      "category": "イベント"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ドラゴンズファン感謝デー開催決定",
+      "description": "今年もドラゴンズのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。",
+      "url": "https://example.com/news/ドラゴンズ-3",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T21:53:10.831216Z",
+      "content": "今年もドラゴンズのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。 詳細は公式サイトをご確認ください。",
+      "category": "イベント"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日ドラゴンズファン感謝デー開催決定",
+      "description": "今年も中日ドラゴンズのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。",
+      "url": "https://example.com/news/中日ドラゴンズ-3",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T21:53:10.831135Z",
+      "content": "今年も中日ドラゴンズのファン感謝デーの開催が決定しました。選手との交流イベントなど盛りだくさんの内容をお届けします。 詳細は公式サイトをご確認ください。",
+      "category": "イベント"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ナゴヤドーム若手選手の成長に期待",
+      "description": "昨シーズン活躍したナゴヤドームの若手選手たちの更なる成長に期待が高まっています。",
+      "url": "https://example.com/news/ナゴヤドーム-4",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T20:53:10.831310Z",
+      "content": "昨シーズン活躍したナゴヤドームの若手選手たちの更なる成長に期待が高まっています。 詳細は公式サイトをご確認ください。",
+      "category": "選手"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "バンテリンドーム若手選手の成長に期待",
+      "description": "昨シーズン活躍したバンテリンドームの若手選手たちの更なる成長に期待が高まっています。",
+      "url": "https://example.com/news/バンテリンドーム-4",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T20:53:10.831278Z",
+      "content": "昨シーズン活躍したバンテリンドームの若手選手たちの更なる成長に期待が高まっています。 詳細は公式サイトをご確認ください。",
+      "category": "選手"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日若手選手の成長に期待",
+      "description": "昨シーズン活躍した中日の若手選手たちの更なる成長に期待が高まっています。",
+      "url": "https://example.com/news/中日-4",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T20:53:10.831252Z",
+      "content": "昨シーズン活躍した中日の若手選手たちの更なる成長に期待が高まっています。 詳細は公式サイトをご確認ください。",
+      "category": "選手"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "ドラゴンズ若手選手の成長に期待",
+      "description": "昨シーズン活躍したドラゴンズの若手選手たちの更なる成長に期待が高まっています。",
+      "url": "https://example.com/news/ドラゴンズ-4",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T20:53:10.831216Z",
+      "content": "昨シーズン活躍したドラゴンズの若手選手たちの更なる成長に期待が高まっています。 詳細は公式サイトをご確認ください。",
+      "category": "選手"
+    },
+    {
+      "source": {
+        "id": "dragons-news",
+        "name": "ドラゴンズニュース"
+      },
+      "author": "ドラゴンズ記者",
+      "title": "中日ドラゴンズ若手選手の成長に期待",
+      "description": "昨シーズン活躍した中日ドラゴンズの若手選手たちの更なる成長に期待が高まっています。",
+      "url": "https://example.com/news/中日ドラゴンズ-4",
+      "urlToImage": "https://via.placeholder.com/400x200",
+      "publishedAt": "2025-08-24T20:53:10.831135Z",
+      "content": "昨シーズン活躍した中日ドラゴンズの若手選手たちの更なる成長に期待が高まっています。 詳細は公式サイトをご確認ください。",
+      "category": "選手"
+    }
+  ],
+  "last_updated": "2025-08-24T23:53:10.831359"
+}
